@@ -1,20 +1,51 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# ComunicaAção: Elementos e Funções da Linguagem
 
-# Run and deploy your AI Studio app
+Uma plataforma educacional interativa projetada para professores de Língua Portuguesa. Otimizada para uso híbrido: Projeção (Datashow) e Sistematização (Caderno).
 
-This contains everything you need to run your app locally.
+## 🚀 Funcionalidades
 
-View your app in AI Studio: https://ai.studio/apps/22a26e92-55b2-4e39-938d-f68689b5f417
+- **Modo Projeção:** Interface com fontes ampliadas e alto contraste, ideal para discussões orais em sala de aula.
+- **Modo Caderno:** Questões focadas em escrita e organização, com comandos claros para cópia no caderno.
+- **Feedback em Tempo Real:** Sistema de validação de respostas com cores (Verde para acerto, Vermelho para erro).
+- **Gabarito Integrado:** Acesso rápido às respostas para o professor.
+- **30 Questões Iniciais:** Cobrindo Elementos da Comunicação e Funções da Linguagem.
 
-## Run Locally
+## 🛠️ Tecnologias Utilizadas
 
-**Prerequisites:**  Node.js
+- **React 19**
+- **TypeScript**
+- **Tailwind CSS 4**
+- **Motion (Framer Motion)**
+- **Lucide React (Ícones)**
+- **Vite**
 
+## 📦 Como Rodar o Projeto
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/seu-usuario/comunicacao-app.git
+   cd comunicacao-app
+   ```
+
+2. **Instale as dependências:**
+   ```bash
+   npm install
+   ```
+
+3. **Inicie o servidor de desenvolvimento:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Acesse no navegador:**
+   `http://localhost:3000`
+
+## 📝 Estrutura do Projeto
+
+- `src/App.tsx`: Componente principal com toda a lógica e banco de questões.
+- `src/index.css`: Configurações de tema e importação da fonte Poppins.
+- `metadata.json`: Metadados do aplicativo.
+
+## 📄 Licença
+
+Este projeto está sob a licença Apache-2.0.
